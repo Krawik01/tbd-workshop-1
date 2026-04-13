@@ -81,7 +81,7 @@ IMPORTANT ❗ ❗ ❗ Please remember to destroy all the resources after each wo
     and staging GCS buckets, and grants the service account IAM permissions for Dataproc worker operation, 
     BigQuery access, and access to the buckets. The module also requires an existing subnet, so it depends on the networking layer.
 
-    Graph for dataproc module
+    Graph for dataproc module 
 
     digraph DataprocModule {
     rankdir=LR;
